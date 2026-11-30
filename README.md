@@ -25,7 +25,7 @@ Price Currency Helper is a Chrome extension for comparing prices while browsing 
 
 ### Availability
 
-The Chrome Web Store listing is being prepared. A verified store installation link will be added after publication.
+[Install Price Currency Helper from the Chrome Web Store](https://chromewebstore.google.com/detail/price-currency-helper/ojofapgabjdindclfbafjpcpmpidfeip).
 
 ### Privacy
 
@@ -64,7 +64,7 @@ This is an independent project, not affiliated with Amazon, Taobao, Tmall or Day
 
 ### 安裝狀態
 
-Chrome 線上應用程式商店資料準備中，正式發布後會補上經確認的安裝連結。
+[前往 Chrome 線上應用程式商店安裝「網頁換匯小幫手」](https://chromewebstore.google.com/detail/price-currency-helper/ojofapgabjdindclfbafjpcpmpidfeip)。
 
 ### 隱私
 
