@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.0.5 — 2026-11-12
+
+- Fixed conversion for prices with the Korean won suffix `원`, such as `25,200원`.
+
+### 繁體中文
+
+- 修正韓元價格以 `원` 結尾時的換算，例如 `25,200원`。
+
 ## 3.0.4 — 2026-11-05
 
 - Process changed webpage regions in bounded batches instead of repeatedly rescanning the whole page.
